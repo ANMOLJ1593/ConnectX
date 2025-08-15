@@ -1,7 +1,5 @@
-# P2P Share
-
-Secure communications and file sharing over WebRTC. P2P Share is a simple web application that enables two peers to connect to each other over UDP protocol and share files, video call etc securely and quickly.
-
+#ConnectX
+Secure communications and file sharing over WebRTC. ConnectX is a simple web application that enables two peers to connect to each other over UDP protocol and share files, video call etc securely and quickly.
 ## Project Folder Structure
 
 ```bash
@@ -43,6 +41,4 @@ Secure communications and file sharing over WebRTC. P2P Share is a simple web ap
 - Add API keys to ```.env.local``` file such as Firebase API keys and server URL.
 - yarn install in both client and server folder
 
-### Screenshots
 
-![Main Dashboard](https://raw.githubusercontent.com/piyushgarg-dev/P2PShare/main/assets/images/ConnectMeP2P.png)
